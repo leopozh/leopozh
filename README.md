@@ -4,7 +4,7 @@
 
 ### BS Software Engineering (May 2027) and MS Computer Science (May 2027)
 
-### Open to: Summer 2027 MS internships and full-time roles starting May 2027
+### Open to: full-time roles starting May 2027
 
 ## Work experience
 
