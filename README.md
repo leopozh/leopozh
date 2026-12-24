@@ -2,7 +2,7 @@
 
 ### BS/MS student at RIT finishing both degrees in 4.5 years (my last semester will be 3 credits online)
 
-### BS Software Engineering (May 2027) and MS Computer Science (December 2027)
+### BS Software Engineering (May 2027) and MS Computer Science (May 2027)
 
 ### Open to: Summer 2027 MS internships and full-time roles starting May 2027
 
