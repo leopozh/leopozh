@@ -1,6 +1,6 @@
 # Hello! I'm Leo
 
-### BS/MS student at RIT finishing both degrees in 4.5 years (my last semester will be 3 credits online)
+### BS/MS student at RIT finishing both degrees in 4 years
 
 ### BS Software Engineering (May 2027) and MS Computer Science (May 2027)
 
